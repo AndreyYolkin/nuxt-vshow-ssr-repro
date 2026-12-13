@@ -15,10 +15,14 @@ npm run dev
 Open the URL printed by Nuxt and check the browser console after hydration.
 Fetch the same URL with `curl` to inspect the SSR HTML.
 
-Both elements should arrive with `display:none`. On Nuxt 4.7.1 with
-`future.compatibilityVersion: 5`, the template emits `display:none` while the
-render function emits `style=""`. Vue logs a hydration style mismatch for the
-render-function element.
+On Nuxt 4.7.1 with `future.compatibilityVersion: 5`, this bug reproduces only
+in development with the Vite Environment API and only when `v-show` is applied
+inside a render function. The render-function element arrives with `style=""`
+and Vue logs a hydration style mismatch. The template element arrives with
+`display:none`.
+
+Production builds of Nuxt 4.7.1 and `4.7.1-2612131151-aa3581b` emit
+`display:none` for both elements and hydrate without warnings.
 
 ## Control
 
