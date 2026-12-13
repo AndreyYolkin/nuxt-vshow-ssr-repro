@@ -1,0 +1,14 @@
+{
+  "name": "nuxt-vshow-ssr-repro",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev": "nuxt dev"
+  },
+  "dependencies": {
+    "nuxt": "4.7.1",
+    "vue": "3.5.47",
+    "vue-router": "5.7.1"
+  }
+}
