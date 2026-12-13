@@ -32,9 +32,11 @@ Stop the dev server and run:
 LEGACY_VITE=1 npm run dev
 ```
 
-This disables `experimental.viteEnvironmentApi` and keeps the compatibility
-version at 5. Both elements arrive with `display:none` and hydration emits no
-mismatch warning.
+In Nuxt 4.7.1, `future.compatibilityVersion: 5` enables the Vite Environment
+API by default. `LEGACY_VITE=1` makes this repro set
+`experimental.viteEnvironmentApi: false`, overriding that default while
+keeping `future.compatibilityVersion: 5`. Both elements arrive with
+`display:none` and hydration emits no mismatch warning.
 
 Direct rendering with `vue/server-renderer` and the same Vue version also
 emits `display:none` for the render-function element.
