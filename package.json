@@ -2,7 +2,7 @@
   "name": "nuxt-vshow-ssr-repro",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@11.7.0",
+  "packageManager": "npm@11.19.0",
   "scripts": {
     "dev": "nuxt dev"
   },

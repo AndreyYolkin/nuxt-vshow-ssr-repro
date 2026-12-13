@@ -5,11 +5,11 @@ The page renders one element with template `v-show="false"` and another with
 
 ## Reproduce
 
-Run with Node.js 24 and pnpm 11.
+Run with Node.js 24 and npm 11.
 
 ```sh
-pnpm install --frozen-lockfile
-pnpm dev
+npm ci
+npm run dev
 ```
 
 Open the URL printed by Nuxt and check the browser console after hydration.
@@ -25,7 +25,7 @@ render-function element.
 Stop the dev server and run:
 
 ```sh
-LEGACY_VITE=1 pnpm dev
+LEGACY_VITE=1 npm run dev
 ```
 
 This disables `experimental.viteEnvironmentApi` and keeps the compatibility
@@ -37,6 +37,6 @@ emits `display:none` for the render-function element.
 
 ## Verified environment
 
-macOS on Apple Silicon, Node.js 24.21.0, pnpm 11.7.0, Nuxt 4.7.1, Vue 3.5.47,
-Vite 8.4.2, and Nitro 2.14.0. Use `pnpm exec nuxt info` to print the local
+macOS on Apple Silicon, Node.js 24.21.0, npm 11.19.0, Nuxt 4.7.1, Vue 3.5.47,
+Vite 8.4.2, and Nitro 2.14.0. Use `npm exec -- nuxt info` to print the local
 environment.
